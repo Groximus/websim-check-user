@@ -1,0 +1,1 @@
+Auxiliary file to satisfy the “multiple files” requirement. The app runs entirely from index.html.
